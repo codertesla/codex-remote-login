@@ -1,5 +1,7 @@
 # Codex CLI Remote Login Automator
 
+English | [简体中文](./README_zh.md)
+
 An elegant, zero-dependency bash script to seamlessly authenticate the [Codex CLI](https://github.com/openai/codex-cli) on remote or headless servers using an ephemeral SSH tunnel.
 
 ## The Problem
