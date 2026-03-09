@@ -30,7 +30,7 @@
 直接在本地机器上下载脚本并赋予执行权限：
 
 ```bash
-git clone https://github.com/yourusername/codex-remote-login.git
+git clone https://github.com/codertesla/codex-remote-login.git
 cd codex-remote-login
 chmod +x codex-remote-login.sh
 ```

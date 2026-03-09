@@ -28,7 +28,7 @@ This script automates the native network tunneling approach. It runs entirely on
 Simply download the script to your local machine and make it executable:
 
 ```bash
-git clone https://github.com/yourusername/codex-remote-login.git
+git clone https://github.com/codertesla/codex-remote-login.git
 cd codex-remote-login
 chmod +x codex-remote-login.sh
 ```
