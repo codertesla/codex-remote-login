@@ -3,7 +3,7 @@
 # codex-remote-login.sh
 # Automate Codex CLI remote authentication using an ephemeral SSH tunnel.
 #
-# GitHub: [Your GitHub Repo URL]
+# GitHub: https://github.com/codertesla/codex-remote-login
 # License: MIT
 #
 # Description:
